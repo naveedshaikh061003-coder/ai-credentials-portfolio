@@ -9,9 +9,11 @@
 <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700;900&display=swap" rel="stylesheet">
 <style>
 body{margin:0;background:#0E0E0E}
-a{color:#FF6A5E}a:hover{color:#FF9A90}
+a{color:#C4100A}a:hover{color:#8F0B06}
 .card{transition:transform .25s ease,border-color .25s ease}
-.card:hover{transform:translateY(-6px);border-color:#4A4A4A !important}
+.card:hover{transform:translateY(-6px);border-color:#CFCFCF !important}
+.deco{display:none}
+@media (min-width:1400px){.deco{display:block}}
 .tile{transition:transform .2s ease}
 .tile:hover{transform:scale(1.06)}
 </style>
@@ -36,29 +38,62 @@ a{color:#FF6A5E}a:hover{color:#FF9A90}
 </div>
 
 <!-- Hero -->
-<div style="max-width: 1312px; margin: 0 auto; padding: 88px 32px 72px; display: flex; flex-wrap: wrap; gap: 64px; align-items: center">
+<div style="position: relative; overflow: hidden; background: #E8140A">
+<svg width="230" height="150" viewBox="0 0 230 150" aria-hidden="true" style="position: absolute; left: 0; top: 0; display: block">
+<defs><linearGradient id="hSun" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFE45C"></stop><stop offset="1" stop-color="#7FE3C6"></stop></linearGradient></defs>
+<circle cx="30" cy="-20" r="92" fill="url(#hSun)"></circle>
+</svg>
+<svg width="760" height="320" viewBox="0 0 760 320" aria-hidden="true" style="position: absolute; left: 50%; top: 0; display: block; overflow: visible">
+<defs><linearGradient id="hTri" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E2C6FF"></stop><stop offset="1" stop-color="#6A4BE0"></stop></linearGradient></defs>
+<circle cx="200" cy="90" r="200" fill="#FF4436" fill-opacity="0.5"></circle>
+<path d="M-200 30 L-142 12 M-188 46 L-108 22 M-170 60 L-118 44" stroke="#FF8BC2" stroke-width="7" stroke-linecap="round"></path>
+<polygon points="370,30 538,14 462,166" fill="url(#hTri)"></polygon>
+</svg>
+<svg width="230" height="200" viewBox="0 0 230 200" aria-hidden="true" style="position: absolute; right: 0; top: 0; display: block">
+<path d="M18 176 C72 148 112 94 222 58" stroke="#25A497" stroke-width="34" stroke-linecap="round" fill="none"></path>
+<path d="M30 168 C82 142 120 92 212 62" stroke="#9BE8DC" stroke-width="4" stroke-dasharray="14 10" stroke-linecap="round" fill="none"></path>
+</svg>
+<svg width="70" height="150" viewBox="0 0 70 150" aria-hidden="true" style="position: absolute; right: 0; top: 330px; display: block">
+<circle cx="82" cy="62" r="62" fill="#7FE3C6"></circle>
+</svg>
+<svg width="320" height="96" viewBox="0 0 320 96" aria-hidden="true" style="position: absolute; left: 0; bottom: 0; display: block">
+<polyline points="18,70 44,30 70,74 96,28 122,72 148,26 174,70 200,24 226,68 252,22 278,66" fill="none" stroke="#FFD23F" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"></polyline>
+<polyline points="30,90 56,54 82,92 108,52 134,90 160,50 186,88" fill="none" stroke="#FFE98A" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"></polyline>
+</svg>
+<svg width="460" height="100" viewBox="0 0 460 100" aria-hidden="true" style="position: absolute; left: 50%; bottom: 0; display: block; overflow: visible">
+<path d="M-60 40 c10 -32 46 -32 42 -4 c-4 24 -36 16 -24 -8 c12 -24 56 -22 60 6 c4 24 -26 28 -26 6 c0 -18 36 -28 54 -2" stroke="#9FDDFF" stroke-width="8" stroke-linecap="round" fill="none"></path>
+<path d="M60 92 C140 40 230 84 300 44 S400 10 450 36" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" fill="none"></path>
+<path d="M60 102 C140 52 230 96 300 56 S400 22 450 48" stroke="#FFFFFF" stroke-width="4" stroke-dasharray="2 9" stroke-linecap="round" fill="none"></path>
+</svg>
+<svg width="440" height="210" viewBox="0 0 440 210" aria-hidden="true" style="position: absolute; right: 0; bottom: 0; display: block">
+<defs><pattern id="hDots" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.8" fill="#FFFFFF" fill-opacity="0.55"></circle></pattern></defs>
+<ellipse cx="400" cy="250" rx="300" ry="180" fill="#2D5FD3"></ellipse>
+<rect x="150" y="130" width="130" height="80" fill="url(#hDots)"></rect>
+<path d="M232 156 L352 110 M284 92 L306 196" stroke="#FF4FA0" stroke-width="22" stroke-linecap="round"></path>
+</svg>
+<div style="position: relative; max-width: 1312px; margin: 0 auto; padding: 96px 32px 136px; display: flex; flex-wrap: wrap; gap: 64px; align-items: center">
 <div style="flex: 999 1 560px; min-width: 0">
-<div style="display: inline-flex; align-items: center; gap: 10px; padding: 8px 14px; border: 1px solid #3A3A3A; border-radius: 999px; font-size: 14px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: #E8E8E8">
-<span style="width: 8px; height: 8px; border-radius: 50%; background: #E8140A"></span>AI Credentials Portfolio
+<div style="display: inline-flex; align-items: center; gap: 10px; padding: 8px 14px; background: #141414; border-radius: 999px; font-size: 14px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: #FFFFFF">
+<span style="width: 8px; height: 8px; border-radius: 50%; background: #FFD23F"></span>AI Credentials Portfolio
 </div>
-<h1 style="margin: 28px 0 0; font-size: clamp(64px, 9vw, 128px); line-height: 0.92; font-weight: 900; letter-spacing: -3px">Naveed<br><span style="color: #E8140A">Shaikh</span></h1>
-<p style="margin: 28px 0 0; max-width: 620px; font-size: 24px; line-height: 1.4; color: #C9C9C9">Eight verified course badges in generative AI, earned across <span style="color: #FFFFFF; font-weight: 700">Claude Academy</span> and <span style="color: #FFFFFF; font-weight: 700">OpenAI Academy</span>.</p>
-<div style="margin-top: 48px; display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 0; border-top: 1px solid #2E2E2E">
+<h1 style="margin: 28px 0 0; font-size: clamp(64px, 9vw, 128px); line-height: 0.92; font-weight: 900; letter-spacing: -3px; color: #FFFFFF">Naveed<br><span style="color: #141414">Shaikh</span></h1>
+<p style="margin: 28px 0 0; max-width: 620px; font-size: 24px; line-height: 1.4; color: #FFFFFF">Eight verified course badges in generative AI, earned across <span style="font-weight: 900">Claude Academy</span> and <span style="font-weight: 900">OpenAI Academy</span>.</p>
+<div style="margin-top: 48px; display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 0; border-top: 2px solid rgba(255,255,255,0.45); max-width: 680px">
 <div style="padding: 20px 20px 0 0">
-<div style="font-size: 56px; font-weight: 900; line-height: 1; color: #E8140A">8</div>
-<div style="margin-top: 8px; font-size: 15px; font-weight: 600; color: #B8B8B8">Badges earned</div>
-</div>
-<div style="padding: 20px 20px 0 0">
-<div style="font-size: 56px; font-weight: 900; line-height: 1">2</div>
-<div style="margin-top: 8px; font-size: 15px; font-weight: 600; color: #B8B8B8">Academies</div>
+<div style="font-size: 56px; font-weight: 900; line-height: 1; color: #141414">8</div>
+<div style="margin-top: 8px; font-size: 15px; font-weight: 700; color: #FFFFFF">Badges earned</div>
 </div>
 <div style="padding: 20px 20px 0 0">
-<div style="font-size: 56px; font-weight: 900; line-height: 1">5</div>
-<div style="margin-top: 8px; font-size: 15px; font-weight: 600; color: #B8B8B8">Claude Academy</div>
+<div style="font-size: 56px; font-weight: 900; line-height: 1; color: #FFFFFF">2</div>
+<div style="margin-top: 8px; font-size: 15px; font-weight: 700; color: #FFFFFF">Academies</div>
+</div>
+<div style="padding: 20px 20px 0 0">
+<div style="font-size: 56px; font-weight: 900; line-height: 1; color: #FFFFFF">5</div>
+<div style="margin-top: 8px; font-size: 15px; font-weight: 700; color: #FFFFFF">Claude Academy</div>
 </div>
 <div style="padding: 20px 0 0 0">
-<div style="font-size: 56px; font-weight: 900; line-height: 1">3</div>
-<div style="margin-top: 8px; font-size: 15px; font-weight: 600; color: #B8B8B8">OpenAI Academy</div>
+<div style="font-size: 56px; font-weight: 900; line-height: 1; color: #FFFFFF">3</div>
+<div style="margin-top: 8px; font-size: 15px; font-weight: 700; color: #FFFFFF">OpenAI Academy</div>
 </div>
 </div>
 </div>
@@ -68,149 +103,192 @@ a{color:#FF6A5E}a:hover{color:#FF9A90}
 <div style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px">
 
 <div style="display: flex; flex-direction: column; align-items: center; gap: 10px">
-<div class="tile" style="width: 100%; aspect-ratio: 1 / 1; border-radius: 22%; background: #2A1209; border: 2px solid #FF7A45; display: flex; align-items: center; justify-content: center; font-size: clamp(28px, 3vw, 42px); font-weight: 700; color: #FF7A45; letter-spacing: -1px">Cl</div>
-<div style="font-size: 13px; font-weight: 600; color: #B8B8B8; text-align: center; line-height: 1.25">Claude 101</div>
+<div class="tile" style="width: 100%; aspect-ratio: 1 / 1; border-radius: 22%; background: #2A1209; border: 2px solid #FF7A45; display: flex; align-items: center; justify-content: center; font-size: clamp(28px, 3vw, 42px); font-weight: 700; color: #FF7A45; letter-spacing: -1px; box-shadow: 0 10px 24px rgba(60,0,0,0.35)">Cl</div>
+<div style="font-size: 13px; font-weight: 700; color: #FFFFFF; text-align: center; line-height: 1.25">Claude 101</div>
 </div>
 
 <div style="display: flex; flex-direction: column; align-items: center; gap: 10px">
-<div class="tile" style="width: 100%; aspect-ratio: 1 / 1; border-radius: 22%; background: #2A1209; border: 2px solid #FF7A45; display: flex; align-items: center; justify-content: center; font-size: clamp(28px, 3vw, 42px); font-weight: 700; color: #FF7A45; letter-spacing: -1px">Cc</div>
-<div style="font-size: 13px; font-weight: 600; color: #B8B8B8; text-align: center; line-height: 1.25">Claude Code</div>
+<div class="tile" style="width: 100%; aspect-ratio: 1 / 1; border-radius: 22%; background: #2A1209; border: 2px solid #FF7A45; display: flex; align-items: center; justify-content: center; font-size: clamp(28px, 3vw, 42px); font-weight: 700; color: #FF7A45; letter-spacing: -1px; box-shadow: 0 10px 24px rgba(60,0,0,0.35)">Cc</div>
+<div style="font-size: 13px; font-weight: 700; color: #FFFFFF; text-align: center; line-height: 1.25">Claude Code</div>
 </div>
 
 <div style="display: flex; flex-direction: column; align-items: center; gap: 10px">
-<div class="tile" style="width: 100%; aspect-ratio: 1 / 1; border-radius: 22%; background: #2A1209; border: 2px solid #FF7A45; display: flex; align-items: center; justify-content: center; font-size: clamp(28px, 3vw, 42px); font-weight: 700; color: #FF7A45; letter-spacing: -1px">Cw</div>
-<div style="font-size: 13px; font-weight: 600; color: #B8B8B8; text-align: center; line-height: 1.25">Cowork</div>
+<div class="tile" style="width: 100%; aspect-ratio: 1 / 1; border-radius: 22%; background: #2A1209; border: 2px solid #FF7A45; display: flex; align-items: center; justify-content: center; font-size: clamp(28px, 3vw, 42px); font-weight: 700; color: #FF7A45; letter-spacing: -1px; box-shadow: 0 10px 24px rgba(60,0,0,0.35)">Cw</div>
+<div style="font-size: 13px; font-weight: 700; color: #FFFFFF; text-align: center; line-height: 1.25">Cowork</div>
 </div>
 
 <div style="display: flex; flex-direction: column; align-items: center; gap: 10px">
-<div class="tile" style="width: 100%; aspect-ratio: 1 / 1; border-radius: 22%; background: #2A1209; border: 2px solid #FF7A45; display: flex; align-items: center; justify-content: center; font-size: clamp(28px, 3vw, 42px); font-weight: 700; color: #FF7A45; letter-spacing: -1px">Ct</div>
-<div style="font-size: 13px; font-weight: 600; color: #B8B8B8; text-align: center; line-height: 1.25">Claude Tag</div>
+<div class="tile" style="width: 100%; aspect-ratio: 1 / 1; border-radius: 22%; background: #2A1209; border: 2px solid #FF7A45; display: flex; align-items: center; justify-content: center; font-size: clamp(28px, 3vw, 42px); font-weight: 700; color: #FF7A45; letter-spacing: -1px; box-shadow: 0 10px 24px rgba(60,0,0,0.35)">Ct</div>
+<div style="font-size: 13px; font-weight: 700; color: #FFFFFF; text-align: center; line-height: 1.25">Claude Tag</div>
 </div>
 
 <div style="display: flex; flex-direction: column; align-items: center; gap: 10px">
-<div class="tile" style="width: 100%; aspect-ratio: 1 / 1; border-radius: 22%; background: #2A1209; border: 2px solid #FF7A45; display: flex; align-items: center; justify-content: center; font-size: clamp(28px, 3vw, 42px); font-weight: 700; color: #FF7A45; letter-spacing: -1px">Cp</div>
-<div style="font-size: 13px; font-weight: 600; color: #B8B8B8; text-align: center; line-height: 1.25">Platform</div>
+<div class="tile" style="width: 100%; aspect-ratio: 1 / 1; border-radius: 22%; background: #2A1209; border: 2px solid #FF7A45; display: flex; align-items: center; justify-content: center; font-size: clamp(28px, 3vw, 42px); font-weight: 700; color: #FF7A45; letter-spacing: -1px; box-shadow: 0 10px 24px rgba(60,0,0,0.35)">Cp</div>
+<div style="font-size: 13px; font-weight: 700; color: #FFFFFF; text-align: center; line-height: 1.25">Platform</div>
 </div>
 
 <div style="display: flex; flex-direction: column; align-items: center; gap: 10px">
-<div class="tile" style="width: 100%; aspect-ratio: 1 / 1; border-radius: 22%; background: #10133A; border: 2px solid #8C9BFF; display: flex; align-items: center; justify-content: center; font-size: clamp(28px, 3vw, 42px); font-weight: 700; color: #8C9BFF; letter-spacing: -1px">Af</div>
-<div style="font-size: 13px; font-weight: 600; color: #B8B8B8; text-align: center; line-height: 1.25">AI Foundations</div>
+<div class="tile" style="width: 100%; aspect-ratio: 1 / 1; border-radius: 22%; background: #10133A; border: 2px solid #8C9BFF; display: flex; align-items: center; justify-content: center; font-size: clamp(28px, 3vw, 42px); font-weight: 700; color: #8C9BFF; letter-spacing: -1px; box-shadow: 0 10px 24px rgba(60,0,0,0.35)">Af</div>
+<div style="font-size: 13px; font-weight: 700; color: #FFFFFF; text-align: center; line-height: 1.25">AI Foundations</div>
 </div>
 
 <div style="display: flex; flex-direction: column; align-items: center; gap: 10px">
-<div class="tile" style="width: 100%; aspect-ratio: 1 / 1; border-radius: 22%; background: #10133A; border: 2px solid #8C9BFF; display: flex; align-items: center; justify-content: center; font-size: clamp(28px, 3vw, 42px); font-weight: 700; color: #8C9BFF; letter-spacing: -1px">Aa</div>
-<div style="font-size: 13px; font-weight: 600; color: #B8B8B8; text-align: center; line-height: 1.25">Applied AI</div>
+<div class="tile" style="width: 100%; aspect-ratio: 1 / 1; border-radius: 22%; background: #10133A; border: 2px solid #8C9BFF; display: flex; align-items: center; justify-content: center; font-size: clamp(28px, 3vw, 42px); font-weight: 700; color: #8C9BFF; letter-spacing: -1px; box-shadow: 0 10px 24px rgba(60,0,0,0.35)">Aa</div>
+<div style="font-size: 13px; font-weight: 700; color: #FFFFFF; text-align: center; line-height: 1.25">Applied AI</div>
 </div>
 
 <div style="display: flex; flex-direction: column; align-items: center; gap: 10px">
-<div class="tile" style="width: 100%; aspect-ratio: 1 / 1; border-radius: 22%; background: #10133A; border: 2px solid #8C9BFF; display: flex; align-items: center; justify-content: center; font-size: clamp(28px, 3vw, 42px); font-weight: 700; color: #8C9BFF; letter-spacing: -1px">Aw</div>
-<div style="font-size: 13px; font-weight: 600; color: #B8B8B8; text-align: center; line-height: 1.25">Agents</div>
+<div class="tile" style="width: 100%; aspect-ratio: 1 / 1; border-radius: 22%; background: #10133A; border: 2px solid #8C9BFF; display: flex; align-items: center; justify-content: center; font-size: clamp(28px, 3vw, 42px); font-weight: 700; color: #8C9BFF; letter-spacing: -1px; box-shadow: 0 10px 24px rgba(60,0,0,0.35)">Aw</div>
+<div style="font-size: 13px; font-weight: 700; color: #FFFFFF; text-align: center; line-height: 1.25">Agents</div>
 </div>
 
 </div>
 </div>
 </div>
+</div>
 
-<!-- Red band -->
-<div style="background: #E8140A; color: #FFFFFF">
+<!-- Highlight band -->
+<div style="background: #FFD23F; color: #141414">
 <div style="max-width: 1312px; margin: 0 auto; padding: 28px 32px; display: flex; flex-wrap: wrap; gap: 16px 48px; align-items: center; justify-content: space-between">
 <div style="font-size: 28px; font-weight: 900; letter-spacing: -0.5px">8 AI badges in 50 days</div>
-<div style="font-size: 18px; font-weight: 600">October 27 → December 16, 2026</div>
+<div style="font-size: 18px; font-weight: 700">October 27 → December 16, 2026</div>
 </div>
 </div>
 
+<!-- White body -->
+<div style="position: relative; overflow: hidden; background: #FFFFFF; color: #141414">
+<svg class="deco" viewBox="0 0 180 280" aria-hidden="true" style="position: absolute; left: calc(50% - 820px); width: 180px; display: block; top: 140px; height: 280px">
+<circle cx="110" cy="90" r="70" fill="#FFD23F"></circle>
+<polygon points="40,190 128,178 84,262" fill="#B89BFF"></polygon>
+</svg>
+<svg class="deco" viewBox="0 0 180 260" aria-hidden="true" style="position: absolute; left: calc(50% + 640px); width: 180px; display: block; top: 430px; height: 260px">
+<defs><pattern id="wDots" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="2" fill="#141414" fill-opacity="0.25"></circle></pattern></defs>
+<ellipse cx="100" cy="130" rx="76" ry="110" fill="#2D5FD3"></ellipse>
+<rect x="10" y="20" width="70" height="84" fill="url(#wDots)"></rect>
+<path d="M50 150 L140 112 M84 84 L102 196" stroke="#FF4FA0" stroke-width="16" stroke-linecap="round"></path>
+</svg>
+<svg class="deco" viewBox="0 0 180 260" aria-hidden="true" style="position: absolute; left: calc(50% - 820px); width: 180px; display: block; top: 900px; height: 260px">
+<path d="M130 20 C80 70 150 130 70 240" stroke="#25A497" stroke-width="28" stroke-linecap="round" fill="none"></path>
+<path d="M130 20 C80 70 150 130 70 240" stroke="#9BE8DC" stroke-width="4" stroke-dasharray="12 10" stroke-linecap="round" fill="none"></path>
+</svg>
+<svg class="deco" viewBox="0 0 180 300" aria-hidden="true" style="position: absolute; left: calc(50% + 640px); width: 180px; display: block; top: 1260px; height: 300px">
+<circle cx="90" cy="100" r="78" fill="#E8140A"></circle>
+<polyline points="20,240 44,206 68,244 92,204 116,242 140,202 164,240" fill="none" stroke="#FFC21A" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"></polyline>
+</svg>
+<svg class="deco" viewBox="0 0 180 240" aria-hidden="true" style="position: absolute; left: calc(50% - 820px); width: 180px; display: block; top: 1680px; height: 240px">
+<circle cx="100" cy="100" r="70" fill="none" stroke="#6A4BE0" stroke-width="10"></circle>
+<circle cx="100" cy="100" r="40" fill="none" stroke="#8C9BFF" stroke-width="8"></circle>
+<circle cx="100" cy="100" r="14" fill="#5B6BF0"></circle>
+<circle cx="40" cy="210" r="22" fill="#7FE3C6"></circle>
+</svg>
+<svg class="deco" viewBox="0 0 180 240" aria-hidden="true" style="position: absolute; left: calc(50% + 640px); width: 180px; display: block; top: 2030px; height: 240px">
+<path d="M30 70 c12 -40 58 -40 54 -6 c-4 30 -44 22 -30 -10 c14 -30 70 -28 74 8 c4 30 -34 34 -34 8 c0 -22 44 -34 62 -2" stroke="#4FB8F0" stroke-width="9" stroke-linecap="round" fill="none"></path>
+<polygon points="40,140 150,150 80,226" fill="#FF7A45"></polygon>
+</svg>
+<svg class="deco" viewBox="0 0 180 200" aria-hidden="true" style="position: absolute; left: calc(50% - 820px); width: 180px; display: block; top: 2380px; height: 200px">
+<path d="M60 40 L150 12 M70 62 L170 32 M88 84 L156 64" stroke="#FF4FA0" stroke-width="9" stroke-linecap="round"></path>
+<rect x="60" y="110" width="100" height="70" fill="url(#wDots)"></rect>
+</svg>
+<svg class="deco" viewBox="0 0 180 170" aria-hidden="true" style="position: absolute; left: calc(50% + 640px); width: 180px; display: block; top: 2720px; height: 170px">
+<circle cx="70" cy="70" r="50" fill="#FFD23F"></circle>
+<path d="M120 110 l36 36 M156 110 l-36 36" stroke="#25A497" stroke-width="10" stroke-linecap="round"></path>
+</svg>
+
 <!-- Claude Academy -->
-<div id="claude" style="max-width: 1312px; margin: 0 auto; padding: 96px 32px 24px">
+<div id="claude" style="position: relative; max-width: 1312px; margin: 0 auto; padding: 96px 32px 24px">
 <div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 24px; margin-bottom: 40px">
 <div>
-<div style="font-size: 15px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: #FF8A5C">Collection 01</div>
-<h2 style="margin: 10px 0 0; font-size: 56px; font-weight: 900; letter-spacing: -1.5px; line-height: 1">Claude Academy</h2>
+<div style="font-size: 15px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: #C2410C">Collection 01</div>
+<div style="margin-top: 10px; display: flex; flex-wrap: wrap; align-items: center; gap: 16px 22px">
+<h2 style="margin: 0; font-size: 56px; font-weight: 900; letter-spacing: -1.5px; line-height: 1">Claude Academy</h2>
+<svg width="124" height="56" viewBox="0 0 124 56" aria-hidden="true" style="display: block; flex: none"><circle cx="28" cy="28" r="15" fill="#FF7A45"></circle><path d="M28 4v6M28 46v6M4 28h6M46 28h6M11 11l4 4M41 41l4 4M45 11l-4 4M15 41l-4 4" stroke="#FF7A45" stroke-width="4" stroke-linecap="round"></path><polyline points="64,36 74,20 84,36 94,20 104,36 114,20" fill="none" stroke="#FFC21A" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"></polyline><circle cx="118" cy="46" r="5" fill="#FF4FA0"></circle></svg>
 </div>
-<p style="margin: 0; max-width: 440px; font-size: 18px; line-height: 1.45; color: #B8B8B8">Course completion badges, each with a public verification link on academy.claude.com.</p>
+</div>
+<p style="margin: 0; max-width: 440px; font-size: 18px; line-height: 1.45; color: #555555">Course completion badges, each with a public verification link on academy.claude.com.</p>
 </div>
 <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 24px">
 
-<div class="card" style="background: #181818; border: 1px solid #2C2C2C; border-radius: 18px; padding: 14px; display: flex; flex-direction: column">
+<div class="card" style="background: #FFFFFF; border: 1px solid #E4E4E4; border-radius: 18px; padding: 14px; box-shadow: 0 14px 36px rgba(20,20,20,0.08); display: flex; flex-direction: column">
 <img src="claude-101.jpg" alt="Claude 101 badge" style="width: 100%; aspect-ratio: 1100 / 750; object-fit: cover; border-radius: 12px; display: block">
 <div style="padding: 20px 8px 8px; display: flex; gap: 16px; align-items: flex-start; flex: 1">
 <div style="flex: none; width: 48px; height: 48px; border-radius: 11px; background: #2A1209; border: 2px solid #FF7A45; color: #FF7A45; font-weight: 700; font-size: 20px; display: flex; align-items: center; justify-content: center">Cl</div>
 <div style="flex: 1; min-width: 0">
 <div style="font-size: 23px; font-weight: 700; line-height: 1.2">Claude 101</div>
-<div style="margin-top: 6px; font-size: 15px; color: #B8B8B8">Issued November 15, 2026</div>
+<div style="margin-top: 6px; font-size: 15px; color: #5A5A5A">Issued November 15, 2026</div>
 </div>
 </div>
-<div style="margin: 12px 8px 4px; padding-top: 14px; border-top: 1px solid #2C2C2C; display: flex; justify-content: space-between; align-items: center; gap: 12px">
-<span style="font-size: 13px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: #9E9E9E">Badge 01</span>
+<div style="margin: 12px 8px 4px; padding-top: 14px; border-top: 1px solid #EBEBEB; display: flex; justify-content: space-between; align-items: center; gap: 12px">
+<span style="font-size: 13px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: #6B6B6B">Badge 01</span>
 <a href="https://academy.claude.com/verify/0cfd26b4defe5f4d052d23bc61f5c461" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 6px; min-height: 44px; font-size: 15px; font-weight: 700; text-decoration: none">Verify badge
 <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M4 10L10 4M5 4h5v5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></a>
 </div>
 </div>
 
-<div class="card" style="background: #181818; border: 1px solid #2C2C2C; border-radius: 18px; padding: 14px; display: flex; flex-direction: column">
+<div class="card" style="background: #FFFFFF; border: 1px solid #E4E4E4; border-radius: 18px; padding: 14px; box-shadow: 0 14px 36px rgba(20,20,20,0.08); display: flex; flex-direction: column">
 <img src="claude-code-101.jpg" alt="Claude Code 101 badge" style="width: 100%; aspect-ratio: 1100 / 750; object-fit: cover; border-radius: 12px; display: block">
 <div style="padding: 20px 8px 8px; display: flex; gap: 16px; align-items: flex-start; flex: 1">
 <div style="flex: none; width: 48px; height: 48px; border-radius: 11px; background: #2A1209; border: 2px solid #FF7A45; color: #FF7A45; font-weight: 700; font-size: 20px; display: flex; align-items: center; justify-content: center">Cc</div>
 <div style="flex: 1; min-width: 0">
 <div style="font-size: 23px; font-weight: 700; line-height: 1.2">Claude Code 101</div>
-<div style="margin-top: 6px; font-size: 15px; color: #B8B8B8">Issued December 3, 2026</div>
+<div style="margin-top: 6px; font-size: 15px; color: #5A5A5A">Issued December 3, 2026</div>
 </div>
 </div>
-<div style="margin: 12px 8px 4px; padding-top: 14px; border-top: 1px solid #2C2C2C; display: flex; justify-content: space-between; align-items: center; gap: 12px">
-<span style="font-size: 13px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: #9E9E9E">Badge 02</span>
+<div style="margin: 12px 8px 4px; padding-top: 14px; border-top: 1px solid #EBEBEB; display: flex; justify-content: space-between; align-items: center; gap: 12px">
+<span style="font-size: 13px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: #6B6B6B">Badge 02</span>
 <a href="https://academy.claude.com/verify/5568c2ebf8e2279294fdf4460d43791d" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 6px; min-height: 44px; font-size: 15px; font-weight: 700; text-decoration: none">Verify badge
 <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M4 10L10 4M5 4h5v5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></a>
 </div>
 </div>
 
-<div class="card" style="background: #181818; border: 1px solid #2C2C2C; border-radius: 18px; padding: 14px; display: flex; flex-direction: column">
+<div class="card" style="background: #FFFFFF; border: 1px solid #E4E4E4; border-radius: 18px; padding: 14px; box-shadow: 0 14px 36px rgba(20,20,20,0.08); display: flex; flex-direction: column">
 <img src="claude-cowork.jpg" alt="Introduction to Claude Cowork badge" style="width: 100%; aspect-ratio: 1100 / 750; object-fit: cover; border-radius: 12px; display: block">
 <div style="padding: 20px 8px 8px; display: flex; gap: 16px; align-items: flex-start; flex: 1">
 <div style="flex: none; width: 48px; height: 48px; border-radius: 11px; background: #2A1209; border: 2px solid #FF7A45; color: #FF7A45; font-weight: 700; font-size: 20px; display: flex; align-items: center; justify-content: center">Cw</div>
 <div style="flex: 1; min-width: 0">
 <div style="font-size: 23px; font-weight: 700; line-height: 1.2">Introduction to Claude Cowork</div>
-<div style="margin-top: 6px; font-size: 15px; color: #B8B8B8">Issued December 3, 2026</div>
+<div style="margin-top: 6px; font-size: 15px; color: #5A5A5A">Issued December 3, 2026</div>
 </div>
 </div>
-<div style="margin: 12px 8px 4px; padding-top: 14px; border-top: 1px solid #2C2C2C; display: flex; justify-content: space-between; align-items: center; gap: 12px">
-<span style="font-size: 13px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: #9E9E9E">Badge 03</span>
+<div style="margin: 12px 8px 4px; padding-top: 14px; border-top: 1px solid #EBEBEB; display: flex; justify-content: space-between; align-items: center; gap: 12px">
+<span style="font-size: 13px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: #6B6B6B">Badge 03</span>
 <a href="https://academy.claude.com/verify/613f899451f65fc2981d2c262f096526" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 6px; min-height: 44px; font-size: 15px; font-weight: 700; text-decoration: none">Verify badge
 <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M4 10L10 4M5 4h5v5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></a>
 </div>
 </div>
 
-<div class="card" style="background: #181818; border: 1px solid #2C2C2C; border-radius: 18px; padding: 14px; display: flex; flex-direction: column">
+<div class="card" style="background: #FFFFFF; border: 1px solid #E4E4E4; border-radius: 18px; padding: 14px; box-shadow: 0 14px 36px rgba(20,20,20,0.08); display: flex; flex-direction: column">
 <img src="claude-tag.jpg" alt="Introduction to Claude Tag badge" style="width: 100%; aspect-ratio: 1100 / 750; object-fit: cover; border-radius: 12px; display: block">
 <div style="padding: 20px 8px 8px; display: flex; gap: 16px; align-items: flex-start; flex: 1">
 <div style="flex: none; width: 48px; height: 48px; border-radius: 11px; background: #2A1209; border: 2px solid #FF7A45; color: #FF7A45; font-weight: 700; font-size: 20px; display: flex; align-items: center; justify-content: center">Ct</div>
 <div style="flex: 1; min-width: 0">
 <div style="font-size: 23px; font-weight: 700; line-height: 1.2">Introduction to Claude Tag</div>
-<div style="margin-top: 6px; font-size: 15px; color: #B8B8B8">Issued December 3, 2026</div>
+<div style="margin-top: 6px; font-size: 15px; color: #5A5A5A">Issued December 3, 2026</div>
 </div>
 </div>
-<div style="margin: 12px 8px 4px; padding-top: 14px; border-top: 1px solid #2C2C2C; display: flex; justify-content: space-between; align-items: center; gap: 12px">
-<span style="font-size: 13px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: #9E9E9E">Badge 04</span>
+<div style="margin: 12px 8px 4px; padding-top: 14px; border-top: 1px solid #EBEBEB; display: flex; justify-content: space-between; align-items: center; gap: 12px">
+<span style="font-size: 13px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: #6B6B6B">Badge 04</span>
 <a href="https://academy.claude.com/verify/d847328cc58e2927ca9dbce7cf57e191" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 6px; min-height: 44px; font-size: 15px; font-weight: 700; text-decoration: none">Verify badge
 <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M4 10L10 4M5 4h5v5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></a>
 </div>
 </div>
 
-<div class="card" style="background: #181818; border: 1px solid #2C2C2C; border-radius: 18px; padding: 14px; display: flex; flex-direction: column">
+<div class="card" style="background: #FFFFFF; border: 1px solid #E4E4E4; border-radius: 18px; padding: 14px; box-shadow: 0 14px 36px rgba(20,20,20,0.08); display: flex; flex-direction: column">
 <img src="claude-platform-101.jpg" alt="Claude Platform 101 badge" style="width: 100%; aspect-ratio: 1100 / 750; object-fit: cover; border-radius: 12px; display: block">
 <div style="padding: 20px 8px 8px; display: flex; gap: 16px; align-items: flex-start; flex: 1">
 <div style="flex: none; width: 48px; height: 48px; border-radius: 11px; background: #2A1209; border: 2px solid #FF7A45; color: #FF7A45; font-weight: 700; font-size: 20px; display: flex; align-items: center; justify-content: center">Cp</div>
 <div style="flex: 1; min-width: 0">
 <div style="font-size: 23px; font-weight: 700; line-height: 1.2">Claude Platform 101</div>
-<div style="margin-top: 6px; font-size: 15px; color: #B8B8B8">Issued December 16, 2026</div>
+<div style="margin-top: 6px; font-size: 15px; color: #5A5A5A">Issued December 16, 2026</div>
 </div>
 </div>
-<div style="margin: 12px 8px 4px; padding-top: 14px; border-top: 1px solid #2C2C2C; display: flex; justify-content: space-between; align-items: center; gap: 12px">
-<span style="font-size: 13px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: #9E9E9E">Badge 05</span>
+<div style="margin: 12px 8px 4px; padding-top: 14px; border-top: 1px solid #EBEBEB; display: flex; justify-content: space-between; align-items: center; gap: 12px">
+<span style="font-size: 13px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: #6B6B6B">Badge 05</span>
 <a href="https://academy.claude.com/verify/aa57568babc054b83c5157f1b65bf469" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 6px; min-height: 44px; font-size: 15px; font-weight: 700; text-decoration: none">Verify badge
 <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M4 10L10 4M5 4h5v5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></a>
 </div>
 </div>
 
-<div style="background: #181818; border: 1px solid #2C2C2C; border-radius: 18px; padding: 36px; display: flex; flex-direction: column; justify-content: space-between; gap: 32px; min-height: 360px">
+<div style="background: #141414; color: #FFFFFF; border: 1px solid #141414; border-radius: 18px; padding: 36px; box-shadow: 0 14px 36px rgba(20,20,20,0.18); display: flex; flex-direction: column; justify-content: space-between; gap: 32px; min-height: 360px">
 <div style="font-size: 15px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: #FF8A5C">Most recent</div>
 <div>
 <div style="font-size: 64px; font-weight: 900; line-height: 0.95; letter-spacing: -2px">Claude<br>Platform 101</div>
@@ -228,17 +306,20 @@ a{color:#FF6A5E}a:hover{color:#FF9A90}
 </div>
 
 <!-- OpenAI Academy -->
-<div id="openai" style="max-width: 1312px; margin: 0 auto; padding: 96px 32px 24px">
+<div id="openai" style="position: relative; max-width: 1312px; margin: 0 auto; padding: 96px 32px 24px">
 <div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 24px; margin-bottom: 40px">
 <div>
-<div style="font-size: 15px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: #9AA6FF">Collection 02</div>
-<h2 style="margin: 10px 0 0; font-size: 56px; font-weight: 900; letter-spacing: -1.5px; line-height: 1">OpenAI Academy</h2>
+<div style="font-size: 15px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: #3F4BC4">Collection 02</div>
+<div style="margin-top: 10px; display: flex; flex-wrap: wrap; align-items: center; gap: 16px 22px">
+<h2 style="margin: 0; font-size: 56px; font-weight: 900; letter-spacing: -1.5px; line-height: 1">OpenAI Academy</h2>
+<svg width="124" height="56" viewBox="0 0 124 56" aria-hidden="true" style="display: block; flex: none"><circle cx="28" cy="28" r="22" fill="none" stroke="#6A4BE0" stroke-width="5"></circle><circle cx="28" cy="28" r="11" fill="#5B6BF0"></circle><polygon points="64,10 102,6 84,46" fill="#B89BFF"></polygon><path d="M104 36l12 12M116 36l-12 12" stroke="#25A497" stroke-width="5" stroke-linecap="round"></path></svg>
 </div>
-<p style="margin: 0; max-width: 460px; font-size: 18px; line-height: 1.45; color: #B8B8B8">All three badges belong to OpenAI Academy's <span style="color: #FFFFFF; font-weight: 700">Apply AI at Work</span> pathway, from a verified issuer and secured on blockchain.</p>
+</div>
+<p style="margin: 0; max-width: 460px; font-size: 18px; line-height: 1.45; color: #555555">All three badges belong to OpenAI Academy's <span style="color: #141414; font-weight: 700">Apply AI at Work</span> pathway, from a verified issuer and secured on blockchain.</p>
 </div>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 24px">
 
-<div class="card" style="background: #181818; border: 1px solid #2C2C2C; border-radius: 18px; padding: 14px; display: flex; flex-direction: column">
+<div class="card" style="background: #FFFFFF; border: 1px solid #E4E4E4; border-radius: 18px; padding: 14px; box-shadow: 0 14px 36px rgba(20,20,20,0.08); display: flex; flex-direction: column">
 <div style="background: #11132B; border-radius: 12px; padding: 28px; display: flex; align-items: center; justify-content: center">
 <img src="openai-ai-foundations.webp" alt="AI Foundations badge" style="width: 58%; max-width: 220px; aspect-ratio: 1 / 1; display: block">
 </div>
@@ -246,31 +327,31 @@ a{color:#FF6A5E}a:hover{color:#FF9A90}
 <div style="flex: none; width: 48px; height: 48px; border-radius: 11px; background: #10133A; border: 2px solid #8C9BFF; color: #8C9BFF; font-weight: 700; font-size: 20px; display: flex; align-items: center; justify-content: center">Af</div>
 <div style="flex: 1; min-width: 0">
 <div style="font-size: 23px; font-weight: 700; line-height: 1.2">AI Foundations</div>
-<div style="margin-top: 6px; font-size: 15px; color: #B8B8B8">Issued October 27, 2026</div>
+<div style="margin-top: 6px; font-size: 15px; color: #5A5A5A">Issued October 27, 2026</div>
 </div>
 </div>
-<p style="margin: 16px 8px 0; font-size: 16px; line-height: 1.5; color: #D0D0D0">Core concepts of AI, large language models and ChatGPT, with practice in clear instructions, useful context, reviewing outputs and responsible everyday use.</p>
-<div style="margin: 16px 8px 0; font-size: 13px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: #9AA6FF">Skills</div>
+<p style="margin: 16px 8px 0; font-size: 16px; line-height: 1.5; color: #3A3A3A">Core concepts of AI, large language models and ChatGPT, with practice in clear instructions, useful context, reviewing outputs and responsible everyday use.</p>
+<div style="margin: 16px 8px 0; font-size: 13px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: #3F4BC4">Skills</div>
 <div style="margin: 10px 8px 0; display: flex; flex-wrap: wrap; gap: 8px; flex: 1; align-content: flex-start">
 
-<span style="padding: 6px 12px; border-radius: 999px; background: #1C2150; color: #C9D0FF; font-size: 14px; font-weight: 600">AI and LLM fundamentals</span>
+<span style="padding: 6px 12px; border-radius: 999px; background: #ECEEFF; color: #27318F; font-size: 14px; font-weight: 600">AI and LLM fundamentals</span>
 
-<span style="padding: 6px 12px; border-radius: 999px; background: #1C2150; color: #C9D0FF; font-size: 14px; font-weight: 600">Prompt writing</span>
+<span style="padding: 6px 12px; border-radius: 999px; background: #ECEEFF; color: #27318F; font-size: 14px; font-weight: 600">Prompt writing</span>
 
-<span style="padding: 6px 12px; border-radius: 999px; background: #1C2150; color: #C9D0FF; font-size: 14px; font-weight: 600">Context setting</span>
+<span style="padding: 6px 12px; border-radius: 999px; background: #ECEEFF; color: #27318F; font-size: 14px; font-weight: 600">Context setting</span>
 
-<span style="padding: 6px 12px; border-radius: 999px; background: #1C2150; color: #C9D0FF; font-size: 14px; font-weight: 600">Output evaluation</span>
+<span style="padding: 6px 12px; border-radius: 999px; background: #ECEEFF; color: #27318F; font-size: 14px; font-weight: 600">Output evaluation</span>
 
-<span style="padding: 6px 12px; border-radius: 999px; background: #1C2150; color: #C9D0FF; font-size: 14px; font-weight: 600">Responsible AI use</span>
+<span style="padding: 6px 12px; border-radius: 999px; background: #ECEEFF; color: #27318F; font-size: 14px; font-weight: 600">Responsible AI use</span>
 
 </div>
-<div style="margin: 18px 8px 4px; padding-top: 14px; border-top: 1px solid #2C2C2C; display: flex; justify-content: space-between; align-items: center; gap: 12px; min-height: 30px">
-<span style="font-size: 13px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: #9E9E9E">Badge 06</span>
-<span style="display: inline-flex; align-items: center; gap: 6px; font-size: 14px; font-weight: 600; color: #C9D0FF"><svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M3 7.2l2.6 2.6L11 4.4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>Verified issuer</span>
+<div style="margin: 18px 8px 4px; padding-top: 14px; border-top: 1px solid #EBEBEB; display: flex; justify-content: space-between; align-items: center; gap: 12px; min-height: 30px">
+<span style="font-size: 13px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: #6B6B6B">Badge 06</span>
+<span style="display: inline-flex; align-items: center; gap: 6px; font-size: 14px; font-weight: 600; color: #3F4BC4"><svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M3 7.2l2.6 2.6L11 4.4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>Verified issuer</span>
 </div>
 </div>
 
-<div class="card" style="background: #181818; border: 1px solid #2C2C2C; border-radius: 18px; padding: 14px; display: flex; flex-direction: column">
+<div class="card" style="background: #FFFFFF; border: 1px solid #E4E4E4; border-radius: 18px; padding: 14px; box-shadow: 0 14px 36px rgba(20,20,20,0.08); display: flex; flex-direction: column">
 <div style="background: #11132B; border-radius: 12px; padding: 28px; display: flex; align-items: center; justify-content: center">
 <img src="openai-applied-ai-foundations.webp" alt="Applied AI Foundations badge" style="width: 58%; max-width: 220px; aspect-ratio: 1 / 1; display: block">
 </div>
@@ -278,31 +359,31 @@ a{color:#FF6A5E}a:hover{color:#FF9A90}
 <div style="flex: none; width: 48px; height: 48px; border-radius: 11px; background: #10133A; border: 2px solid #8C9BFF; color: #8C9BFF; font-weight: 700; font-size: 20px; display: flex; align-items: center; justify-content: center">Aa</div>
 <div style="flex: 1; min-width: 0">
 <div style="font-size: 23px; font-weight: 700; line-height: 1.2">Applied AI Foundations</div>
-<div style="margin-top: 6px; font-size: 15px; color: #B8B8B8">Issued November 3, 2026</div>
+<div style="margin-top: 6px; font-size: 15px; color: #5A5A5A">Issued November 3, 2026</div>
 </div>
 </div>
-<p style="margin: 16px 8px 0; font-size: 16px; line-height: 1.5; color: #D0D0D0">Turning a recurring task into a repeatable AI workflow: breaking work into steps, choosing where ChatGPT helps and building in review points.</p>
-<div style="margin: 16px 8px 0; font-size: 13px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: #9AA6FF">Skills</div>
+<p style="margin: 16px 8px 0; font-size: 16px; line-height: 1.5; color: #3A3A3A">Turning a recurring task into a repeatable AI workflow: breaking work into steps, choosing where ChatGPT helps and building in review points.</p>
+<div style="margin: 16px 8px 0; font-size: 13px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: #3F4BC4">Skills</div>
 <div style="margin: 10px 8px 0; display: flex; flex-wrap: wrap; gap: 8px; flex: 1; align-content: flex-start">
 
-<span style="padding: 6px 12px; border-radius: 999px; background: #1C2150; color: #C9D0FF; font-size: 14px; font-weight: 600">AI workflow design</span>
+<span style="padding: 6px 12px; border-radius: 999px; background: #ECEEFF; color: #27318F; font-size: 14px; font-weight: 600">AI workflow design</span>
 
-<span style="padding: 6px 12px; border-radius: 999px; background: #1C2150; color: #C9D0FF; font-size: 14px; font-weight: 600">Multi-step task decomposition</span>
+<span style="padding: 6px 12px; border-radius: 999px; background: #ECEEFF; color: #27318F; font-size: 14px; font-weight: 600">Multi-step task decomposition</span>
 
-<span style="padding: 6px 12px; border-radius: 999px; background: #1C2150; color: #C9D0FF; font-size: 14px; font-weight: 600">Capability selection</span>
+<span style="padding: 6px 12px; border-radius: 999px; background: #ECEEFF; color: #27318F; font-size: 14px; font-weight: 600">Capability selection</span>
 
-<span style="padding: 6px 12px; border-radius: 999px; background: #1C2150; color: #C9D0FF; font-size: 14px; font-weight: 600">Workflow review checkpoints</span>
+<span style="padding: 6px 12px; border-radius: 999px; background: #ECEEFF; color: #27318F; font-size: 14px; font-weight: 600">Workflow review checkpoints</span>
 
-<span style="padding: 6px 12px; border-radius: 999px; background: #1C2150; color: #C9D0FF; font-size: 14px; font-weight: 600">Reusable AI workflow planning</span>
+<span style="padding: 6px 12px; border-radius: 999px; background: #ECEEFF; color: #27318F; font-size: 14px; font-weight: 600">Reusable AI workflow planning</span>
 
 </div>
-<div style="margin: 18px 8px 4px; padding-top: 14px; border-top: 1px solid #2C2C2C; display: flex; justify-content: space-between; align-items: center; gap: 12px; min-height: 30px">
-<span style="font-size: 13px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: #9E9E9E">Badge 07</span>
-<span style="display: inline-flex; align-items: center; gap: 6px; font-size: 14px; font-weight: 600; color: #C9D0FF"><svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M3 7.2l2.6 2.6L11 4.4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>Verified issuer</span>
+<div style="margin: 18px 8px 4px; padding-top: 14px; border-top: 1px solid #EBEBEB; display: flex; justify-content: space-between; align-items: center; gap: 12px; min-height: 30px">
+<span style="font-size: 13px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: #6B6B6B">Badge 07</span>
+<span style="display: inline-flex; align-items: center; gap: 6px; font-size: 14px; font-weight: 600; color: #3F4BC4"><svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M3 7.2l2.6 2.6L11 4.4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>Verified issuer</span>
 </div>
 </div>
 
-<div class="card" style="background: #181818; border: 1px solid #2C2C2C; border-radius: 18px; padding: 14px; display: flex; flex-direction: column">
+<div class="card" style="background: #FFFFFF; border: 1px solid #E4E4E4; border-radius: 18px; padding: 14px; box-shadow: 0 14px 36px rgba(20,20,20,0.08); display: flex; flex-direction: column">
 <div style="background: #11132B; border-radius: 12px; padding: 28px; display: flex; align-items: center; justify-content: center">
 <img src="openai-agents-workflows.webp" alt="Agents and Workflows badge" style="width: 58%; max-width: 220px; aspect-ratio: 1 / 1; display: block">
 </div>
@@ -310,27 +391,27 @@ a{color:#FF6A5E}a:hover{color:#FF9A90}
 <div style="flex: none; width: 48px; height: 48px; border-radius: 11px; background: #10133A; border: 2px solid #8C9BFF; color: #8C9BFF; font-weight: 700; font-size: 20px; display: flex; align-items: center; justify-content: center">Aw</div>
 <div style="flex: 1; min-width: 0">
 <div style="font-size: 23px; font-weight: 700; line-height: 1.2">Agents and Workflows</div>
-<div style="margin-top: 6px; font-size: 15px; color: #B8B8B8">Issued November 11, 2026</div>
+<div style="margin-top: 6px; font-size: 15px; color: #5A5A5A">Issued November 11, 2026</div>
 </div>
 </div>
-<p style="margin: 16px 8px 0; font-size: 16px; line-height: 1.5; color: #D0D0D0">Directing AI agents through structured work: giving context, defining outputs, setting boundaries, reviewing drafts and improving the workflow. Assessment passed with a score of 80% or higher.</p>
-<div style="margin: 16px 8px 0; font-size: 13px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: #9AA6FF">Skills</div>
+<p style="margin: 16px 8px 0; font-size: 16px; line-height: 1.5; color: #3A3A3A">Directing AI agents through structured work: giving context, defining outputs, setting boundaries, reviewing drafts and improving the workflow. Assessment passed with a score of 80% or higher.</p>
+<div style="margin: 16px 8px 0; font-size: 13px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: #3F4BC4">Skills</div>
 <div style="margin: 10px 8px 0; display: flex; flex-wrap: wrap; gap: 8px; flex: 1; align-content: flex-start">
 
-<span style="padding: 6px 12px; border-radius: 999px; background: #1C2150; color: #C9D0FF; font-size: 14px; font-weight: 600">Agent task scoping</span>
+<span style="padding: 6px 12px; border-radius: 999px; background: #ECEEFF; color: #27318F; font-size: 14px; font-weight: 600">Agent task scoping</span>
 
-<span style="padding: 6px 12px; border-radius: 999px; background: #1C2150; color: #C9D0FF; font-size: 14px; font-weight: 600">Context gathering for agents</span>
+<span style="padding: 6px 12px; border-radius: 999px; background: #ECEEFF; color: #27318F; font-size: 14px; font-weight: 600">Context gathering for agents</span>
 
-<span style="padding: 6px 12px; border-radius: 999px; background: #1C2150; color: #C9D0FF; font-size: 14px; font-weight: 600">Draft generation and review</span>
+<span style="padding: 6px 12px; border-radius: 999px; background: #ECEEFF; color: #27318F; font-size: 14px; font-weight: 600">Draft generation and review</span>
 
-<span style="padding: 6px 12px; border-radius: 999px; background: #1C2150; color: #C9D0FF; font-size: 14px; font-weight: 600">Agent output verification</span>
+<span style="padding: 6px 12px; border-radius: 999px; background: #ECEEFF; color: #27318F; font-size: 14px; font-weight: 600">Agent output verification</span>
 
-<span style="padding: 6px 12px; border-radius: 999px; background: #1C2150; color: #C9D0FF; font-size: 14px; font-weight: 600">Workflow improvement</span>
+<span style="padding: 6px 12px; border-radius: 999px; background: #ECEEFF; color: #27318F; font-size: 14px; font-weight: 600">Workflow improvement</span>
 
 </div>
-<div style="margin: 18px 8px 4px; padding-top: 14px; border-top: 1px solid #2C2C2C; display: flex; justify-content: space-between; align-items: center; gap: 12px; min-height: 30px">
-<span style="font-size: 13px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: #9E9E9E">Badge 08</span>
-<span style="display: inline-flex; align-items: center; gap: 6px; font-size: 14px; font-weight: 600; color: #C9D0FF"><svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M3 7.2l2.6 2.6L11 4.4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>Verified issuer</span>
+<div style="margin: 18px 8px 4px; padding-top: 14px; border-top: 1px solid #EBEBEB; display: flex; justify-content: space-between; align-items: center; gap: 12px; min-height: 30px">
+<span style="font-size: 13px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: #6B6B6B">Badge 08</span>
+<span style="display: inline-flex; align-items: center; gap: 6px; font-size: 14px; font-weight: 600; color: #3F4BC4"><svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M3 7.2l2.6 2.6L11 4.4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>Verified issuer</span>
 </div>
 </div>
 
@@ -338,89 +419,107 @@ a{color:#FF6A5E}a:hover{color:#FF9A90}
 </div>
 
 <!-- Journey -->
-<div id="journey" style="max-width: 1312px; margin: 0 auto; padding: 96px 32px 24px">
+<div id="journey" style="position: relative; max-width: 1312px; margin: 0 auto; padding: 96px 32px 24px">
 <div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 24px; margin-bottom: 40px">
 <div>
-<div style="font-size: 15px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: #FF6A5E">Learning journey</div>
-<h2 style="margin: 10px 0 0; font-size: 56px; font-weight: 900; letter-spacing: -1.5px; line-height: 1">AI learning timeline</h2>
+<div style="font-size: 15px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: #C4100A">Learning journey</div>
+<div style="margin-top: 10px; display: flex; flex-wrap: wrap; align-items: center; gap: 16px 22px">
+<h2 style="margin: 0; font-size: 56px; font-weight: 900; letter-spacing: -1.5px; line-height: 1">AI learning timeline</h2>
+<svg width="124" height="56" viewBox="0 0 124 56" aria-hidden="true" style="display: block; flex: none"><path d="M8 44 C30 14 56 52 92 20" stroke="#141414" stroke-width="3" stroke-dasharray="2 8" stroke-linecap="round" fill="none"></path><circle cx="8" cy="44" r="7" fill="#5B6BF0"></circle><circle cx="50" cy="34" r="7" fill="#FF7A45"></circle><circle cx="92" cy="20" r="7" fill="#E8140A"></circle><path d="M112 4v16M104 12h16" stroke="#FFC21A" stroke-width="5" stroke-linecap="round"></path></svg>
 </div>
-<div style="display: flex; flex-wrap: wrap; gap: 24px; font-size: 15px; font-weight: 600; color: #D6D6D6">
-<span style="display: inline-flex; align-items: center; gap: 8px"><span style="width: 14px; height: 14px; border-radius: 4px; background: #8C9BFF"></span>OpenAI Academy</span>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 24px; font-size: 15px; font-weight: 600; color: #3A3A3A">
+<span style="display: inline-flex; align-items: center; gap: 8px"><span style="width: 14px; height: 14px; border-radius: 4px; background: #5B6BF0"></span>OpenAI Academy</span>
 <span style="display: inline-flex; align-items: center; gap: 8px"><span style="width: 14px; height: 14px; border-radius: 4px; background: #FF7A45"></span>Claude Academy</span>
 </div>
 </div>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 20px">
 
-<div style="border-top: 4px solid #8C9BFF; padding-top: 20px">
-<div style="font-size: 14px; font-weight: 700; color: #B8B8B8; letter-spacing: 1px; text-transform: uppercase">2026</div>
+<div style="border-top: 4px solid #5B6BF0; padding-top: 20px">
+<div style="font-size: 14px; font-weight: 700; color: #6B6B6B; letter-spacing: 1px; text-transform: uppercase">2026</div>
 <div style="margin-top: 4px; font-size: 30px; font-weight: 900; letter-spacing: -0.5px">Oct 27</div>
-<div style="margin-top: 12px; font-size: 17px; line-height: 1.5; color: #E0E0E0; white-space: pre-line">AI Foundations</div>
+<div style="margin-top: 12px; font-size: 17px; line-height: 1.5; color: #2A2A2A; white-space: pre-line">AI Foundations</div>
 </div>
 
-<div style="border-top: 4px solid #8C9BFF; padding-top: 20px">
-<div style="font-size: 14px; font-weight: 700; color: #B8B8B8; letter-spacing: 1px; text-transform: uppercase">2026</div>
+<div style="border-top: 4px solid #5B6BF0; padding-top: 20px">
+<div style="font-size: 14px; font-weight: 700; color: #6B6B6B; letter-spacing: 1px; text-transform: uppercase">2026</div>
 <div style="margin-top: 4px; font-size: 30px; font-weight: 900; letter-spacing: -0.5px">Nov 3</div>
-<div style="margin-top: 12px; font-size: 17px; line-height: 1.5; color: #E0E0E0; white-space: pre-line">Applied AI Foundations</div>
+<div style="margin-top: 12px; font-size: 17px; line-height: 1.5; color: #2A2A2A; white-space: pre-line">Applied AI Foundations</div>
 </div>
 
-<div style="border-top: 4px solid #8C9BFF; padding-top: 20px">
-<div style="font-size: 14px; font-weight: 700; color: #B8B8B8; letter-spacing: 1px; text-transform: uppercase">2026</div>
+<div style="border-top: 4px solid #5B6BF0; padding-top: 20px">
+<div style="font-size: 14px; font-weight: 700; color: #6B6B6B; letter-spacing: 1px; text-transform: uppercase">2026</div>
 <div style="margin-top: 4px; font-size: 30px; font-weight: 900; letter-spacing: -0.5px">Nov 11</div>
-<div style="margin-top: 12px; font-size: 17px; line-height: 1.5; color: #E0E0E0; white-space: pre-line">Agents and Workflows</div>
+<div style="margin-top: 12px; font-size: 17px; line-height: 1.5; color: #2A2A2A; white-space: pre-line">Agents and Workflows</div>
 </div>
 
 <div style="border-top: 4px solid #FF7A45; padding-top: 20px">
-<div style="font-size: 14px; font-weight: 700; color: #B8B8B8; letter-spacing: 1px; text-transform: uppercase">2026</div>
+<div style="font-size: 14px; font-weight: 700; color: #6B6B6B; letter-spacing: 1px; text-transform: uppercase">2026</div>
 <div style="margin-top: 4px; font-size: 30px; font-weight: 900; letter-spacing: -0.5px">Nov 15</div>
-<div style="margin-top: 12px; font-size: 17px; line-height: 1.5; color: #E0E0E0; white-space: pre-line">Claude 101</div>
+<div style="margin-top: 12px; font-size: 17px; line-height: 1.5; color: #2A2A2A; white-space: pre-line">Claude 101</div>
 </div>
 
 <div style="border-top: 4px solid #FF7A45; padding-top: 20px">
-<div style="font-size: 14px; font-weight: 700; color: #B8B8B8; letter-spacing: 1px; text-transform: uppercase">2026</div>
+<div style="font-size: 14px; font-weight: 700; color: #6B6B6B; letter-spacing: 1px; text-transform: uppercase">2026</div>
 <div style="margin-top: 4px; font-size: 30px; font-weight: 900; letter-spacing: -0.5px">Dec 3</div>
-<div style="margin-top: 12px; font-size: 17px; line-height: 1.5; color: #E0E0E0; white-space: pre-line">Claude Code 101
+<div style="margin-top: 12px; font-size: 17px; line-height: 1.5; color: #2A2A2A; white-space: pre-line">Claude Code 101
 Introduction to Claude Cowork
 Introduction to Claude Tag</div>
 </div>
 
 <div style="border-top: 4px solid #FF7A45; padding-top: 20px">
-<div style="font-size: 14px; font-weight: 700; color: #B8B8B8; letter-spacing: 1px; text-transform: uppercase">2026</div>
+<div style="font-size: 14px; font-weight: 700; color: #6B6B6B; letter-spacing: 1px; text-transform: uppercase">2026</div>
 <div style="margin-top: 4px; font-size: 30px; font-weight: 900; letter-spacing: -0.5px">Dec 16</div>
-<div style="margin-top: 12px; font-size: 17px; line-height: 1.5; color: #E0E0E0; white-space: pre-line">Claude Platform 101</div>
+<div style="margin-top: 12px; font-size: 17px; line-height: 1.5; color: #2A2A2A; white-space: pre-line">Claude Platform 101</div>
 </div>
 
 </div>
 </div>
 
 <!-- Skill areas -->
-<div style="max-width: 1312px; margin: 0 auto; padding: 96px 32px 0">
-<div style="background: #181818; border: 1px solid #2C2C2C; border-radius: 24px; padding: 48px; display: flex; flex-wrap: wrap; gap: 32px 64px; align-items: flex-start">
+<div style="position: relative; max-width: 1312px; margin: 0 auto; padding: 96px 32px 0">
+<div style="position: relative; overflow: hidden; background: #E8140A; border-radius: 24px">
+<svg width="200" height="90" viewBox="0 0 200 90" aria-hidden="true" style="position: absolute; right: 0; top: 0; display: block">
+<circle cx="170" cy="-30" r="80" fill="#FFE45C"></circle>
+<polygon points="20,10 74,4 50,52" fill="#B89BFF"></polygon>
+</svg>
+<svg width="260" height="70" viewBox="0 0 260 70" aria-hidden="true" style="position: absolute; left: 0; bottom: 0; display: block">
+<ellipse cx="40" cy="96" rx="180" ry="70" fill="#2D5FD3"></ellipse>
+<path d="M150 50 c10 -18 32 -18 30 2 c-2 16 -22 12 -14 -4 c8 -16 34 -12 36 6" stroke="#9FDDFF" stroke-width="6" stroke-linecap="round" fill="none"></path>
+</svg>
+<svg width="300" height="70" viewBox="0 0 300 70" aria-hidden="true" style="position: absolute; right: 0; bottom: 0; display: block">
+<path d="M40 64 C90 40 150 30 300 22" stroke="#25A497" stroke-width="24" stroke-linecap="round" fill="none"></path>
+<path d="M200 60 L250 42 M222 30 L232 72" stroke="#FF4FA0" stroke-width="12" stroke-linecap="round"></path>
+</svg>
+<div style="position: relative; padding: 56px 56px 96px; display: flex; flex-wrap: wrap; gap: 32px 64px; align-items: flex-start">
 <div style="flex: 1 1 280px">
-<div style="font-size: 15px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: #FF6A5E">Areas covered</div>
-<h2 style="margin: 10px 0 0; font-size: 40px; font-weight: 900; letter-spacing: -1px; line-height: 1.05">What these courses span</h2>
+<div style="display: inline-block; padding: 6px 12px; background: #141414; border-radius: 999px; font-size: 13px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: #FFFFFF">Areas covered</div>
+<h2 style="margin: 14px 0 0; font-size: 44px; font-weight: 900; letter-spacing: -1px; line-height: 1.02; color: #FFFFFF">What these courses span</h2>
 </div>
 <div style="flex: 2 1 480px; display: flex; flex-wrap: wrap; gap: 12px">
-<span style="padding: 12px 20px; border-radius: 999px; border: 1px solid #FF7A45; color: #FFB08F; font-size: 17px; font-weight: 600">Claude fundamentals</span>
-<span style="padding: 12px 20px; border-radius: 999px; border: 1px solid #FF7A45; color: #FFB08F; font-size: 17px; font-weight: 600">Claude Code</span>
-<span style="padding: 12px 20px; border-radius: 999px; border: 1px solid #FF7A45; color: #FFB08F; font-size: 17px; font-weight: 600">Claude Platform</span>
-<span style="padding: 12px 20px; border-radius: 999px; border: 1px solid #FF7A45; color: #FFB08F; font-size: 17px; font-weight: 600">Claude Cowork</span>
-<span style="padding: 12px 20px; border-radius: 999px; border: 1px solid #FF7A45; color: #FFB08F; font-size: 17px; font-weight: 600">Claude Tag</span>
-<span style="padding: 12px 20px; border-radius: 999px; border: 1px solid #8C9BFF; color: #B9C2FF; font-size: 17px; font-weight: 600">AI foundations</span>
-<span style="padding: 12px 20px; border-radius: 999px; border: 1px solid #8C9BFF; color: #B9C2FF; font-size: 17px; font-weight: 600">Applied AI</span>
-<span style="padding: 12px 20px; border-radius: 999px; border: 1px solid #8C9BFF; color: #B9C2FF; font-size: 17px; font-weight: 600">Agents and workflows</span>
+<span style="padding: 12px 20px; border-radius: 999px; background: #FFFFFF; color: #141414; font-size: 17px; font-weight: 700">Claude fundamentals</span>
+<span style="padding: 12px 20px; border-radius: 999px; background: #FFFFFF; color: #141414; font-size: 17px; font-weight: 700">Claude Code</span>
+<span style="padding: 12px 20px; border-radius: 999px; background: #FFFFFF; color: #141414; font-size: 17px; font-weight: 700">Claude Platform</span>
+<span style="padding: 12px 20px; border-radius: 999px; background: #FFFFFF; color: #141414; font-size: 17px; font-weight: 700">Claude Cowork</span>
+<span style="padding: 12px 20px; border-radius: 999px; background: #FFFFFF; color: #141414; font-size: 17px; font-weight: 700">Claude Tag</span>
+<span style="padding: 12px 20px; border-radius: 999px; background: #141414; color: #FFFFFF; font-size: 17px; font-weight: 700">AI foundations</span>
+<span style="padding: 12px 20px; border-radius: 999px; background: #141414; color: #FFFFFF; font-size: 17px; font-weight: 700">Applied AI</span>
+<span style="padding: 12px 20px; border-radius: 999px; background: #141414; color: #FFFFFF; font-size: 17px; font-weight: 700">Agents and workflows</span>
+</div>
 </div>
 </div>
 </div>
 
 <!-- Footer -->
-<div style="max-width: 1312px; margin: 0 auto; padding: 72px 32px 56px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 20px; font-size: 15px; color: #9E9E9E">
+<div style="position: relative; max-width: 1312px; margin: 0 auto; padding: 72px 32px 56px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 20px; font-size: 15px; color: #5A5A5A">
 <div style="display: flex; align-items: center; gap: 12px">
 <div style="width: 32px; height: 32px; border-radius: 8px; background: #E8140A; display: flex; align-items: center; justify-content: center; font-weight: 900; font-size: 14px; color: #FFFFFF">NS</div>
-<span style="color: #D6D6D6; font-weight: 600">Naveed Shaikh · AI Credentials Portfolio</span>
+<span style="color: #141414; font-weight: 600">Naveed Shaikh · AI Credentials Portfolio</span>
 </div>
 <div>Compiled December 2026</div>
 </div>
 
+</div>
 </div>
 </body>
 </html>
